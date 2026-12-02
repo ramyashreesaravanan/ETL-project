@@ -1,0 +1,9 @@
+pandas
+python-dateutil
+faker
+matplotlib
+SQLAlchemy
+python-dotenv
+jinja2
+azure-storage-blob
+pyodbc

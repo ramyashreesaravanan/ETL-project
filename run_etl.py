@@ -1,6 +1,6 @@
 from extractor import extract
 from etl.transformer import transform
-from etl.loader import load
+from loader import load
 from etl.viz import create_report
 from etl.emailer import send_email
 from etl.azure_loader import load_to_azure

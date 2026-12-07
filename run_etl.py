@@ -1,4 +1,4 @@
-from etl.extractor import extract
+from extractor import extract
 from etl.transformer import transform
 from etl.loader import load
 from etl.viz import create_report

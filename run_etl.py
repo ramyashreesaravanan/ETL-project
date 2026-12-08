@@ -10,7 +10,7 @@ from pathlib import Path
 
 def main():
     load_dotenv()
-    csv = os.environ.get('CSV_PATH', 'data/dummy_data.csv')
+    csv = os.environ.get('CSV_PATH', 'dummy_data.csv')
     db = os.environ.get('DB_PATH', 'data/etl.db')
     table = os.environ.get('TABLE_NAME', 'data')
     report_dir = os.environ.get('REPORT_DIR', 'reports')

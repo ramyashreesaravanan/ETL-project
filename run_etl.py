@@ -1,10 +1,9 @@
 from extractor import extract
-from etl.transformer import transform
+from transformer import transform
 from loader import load
-from etl.viz import create_report
-from etl.emailer import send_email
-from etl.azure_loader import load_to_azure
-from etl.azure_sql_reader import read_from_azure_sql
+from viz import create_report
+from emailer import send_email
+from azure_loader import load_to_azure
 import os
 from dotenv import load_dotenv
 from pathlib import Path
